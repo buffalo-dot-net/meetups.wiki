@@ -3,3 +3,4 @@ This page holds the list of ideas and topics people want to present or want to s
 | Topic | Presenter | Ready to Present | Requester |
 |:----- |:--------- |:---------------- |:--------- |
 | Continuous Delivery with Appveyor, GitHub, and Squirrel | Adam Weiss | Yes | |
+| Writing a live code analyzer with Roslyn | Colin Higgins | No | |
