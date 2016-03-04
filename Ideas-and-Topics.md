@@ -4,4 +4,4 @@ This page holds the list of ideas and topics people want to present or want to s
 |:----- |:--------- |:---------------- |:--------- |
 | Continuous Delivery with Appveyor, GitHub, and Squirrel | Adam Weiss | Yes | |
 | Writing a live code analyzer with Roslyn | Colin Higgins | No | |
-| Skills to master to ensure you can get a job in .NET | Adam Weiss | No | |
+| What .NET hiring managers are looking for | Adam Weiss | No | |
