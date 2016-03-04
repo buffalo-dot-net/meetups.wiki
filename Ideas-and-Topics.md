@@ -6,5 +6,5 @@ This page holds the list of ideas and topics people want to present or want to s
 | Lightning talk: Writing a live code analyzer with Roslyn | Colin Higgins | No | |
 | Lightning talk: What .NET hiring managers are looking for | Adam Weiss | No | |
 | Lightning talk: Xamarin Forms | Terry Westley | No | |
-| Lightning talk: .net core / asp.net core | | No | Adam Weiss |
+| Lightning talk: .Net Core / ASP.NET Core | | No | Adam Weiss |
 | Lightning talk: ASP.NET MVC or Web API | | No | Adam Weiss |
