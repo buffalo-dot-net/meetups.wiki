@@ -8,3 +8,4 @@ This page holds the list of ideas and topics people want to present or want to s
 | Lightning talk: Xamarin Forms | Terry Westley | No | |
 | Lightning talk: .Net Core / ASP.NET Core | | No | Adam Weiss |
 | Lightning talk: ASP.NET MVC or Web API | | No | Adam Weiss |
+| Getting Started with NServiceBus | | No | Colin Higgins |
